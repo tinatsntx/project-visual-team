@@ -288,11 +288,11 @@ until those clients are updated.
 - Auto-deploy off: coordinator reviews each result before deploying.
 - In-memory tasks disappear on restart. Use synthetic M0 data.
 
-ChatGPT development app: **Visual Team M0**
+ChatGPT development app: **Visual Team M0 (Railway)**
 
-- App: `asdk_app_6aa8123840f081918b2cd299cb5ca93d`.
-- Connector: `plugin_asdk_app_6aa8123840f081918b2cd299cb5ca93d`.
-- [App details](https://chatgpt.com/plugins/plugin_asdk_app_6aa8123840f081918b2cd299cb5ca93d).
+- App: `asdk_app_6afde5d49ea88191a4a8c6d0f01108e3`.
+- Connector: `plugin_asdk_app_6afde5d49ea88191a4a8c6d0f01108e3`.
+- [App details](https://chatgpt.com/plugins/plugin_asdk_app_6afde5d49ea88191a4a8c6d0f01108e3).
 - [Start visual task — earlier QA conversation](https://chatgpt.com/c/6aa81bf1-cd7c-83ea-8ce8-86707bcf2061).
 - Latest real-host QA: [Render visual task](https://chatgpt.com/c/6aa949a4-a5b4-83ea-9586-4835f4304167).
   Fresh `4fb3548` completed-task render, correct seven events including
