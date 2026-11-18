@@ -186,7 +186,7 @@ events reach the same endpoint the host tools use.
 ### 2.5 Self-hosting / pointing at your own server
 
 The committed `plugin/mcp.json` points at the tested hosted endpoint
-(`https://project-visual-team-mcp.onrender.com/mcp`). To self-host, edit
+(`https://visual-team-mcp-production.up.railway.app/mcp`). To self-host, edit
 that `url` to your own HTTPS endpoint **before** building or installing the
 package — the compat build copies it verbatim (translating only the
 `streamable-http` → `http` transport spelling). The commit carries the

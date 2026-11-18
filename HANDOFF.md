@@ -271,11 +271,13 @@ Evidence: `docs/m2-consumer-workflow-acceptance.md`.
 
 ## Deployment and installation
 
-Render: [project-visual-team-mcp](https://dashboard.render.com/web/srv-dak13nmk1f9s73ajm0dg)
+Railway serves the current configuration. Existing installs that still carry the
+old URL connect to [the legacy Render service](https://dashboard.render.com/web/srv-dak13nmk1f9s73ajm0dg)
+until those clients are updated.
 
-- MCP: https://project-visual-team-mcp.onrender.com/mcp
-- Health: https://project-visual-team-mcp.onrender.com/healthz
-- Free Node service, Ohio; Node `24.12.0`, `NODE_ENV=production`.
+- MCP: https://visual-team-mcp-production.up.railway.app/mcp
+- Health: https://visual-team-mcp-production.up.railway.app/healthz
+- Node `24.12.0`, `NODE_ENV=production`.
 - Build: `npm ci --include=dev && npm run build && npm run typecheck && npm test`
 - Start: `npm start --workspace @visual-team/mcp-server`
 - Deploy `dep-dakpdt15efls73d5b7r0` live at
@@ -439,7 +441,7 @@ npm start --workspace @visual-team/mcp-server
 For native hosted-hook testing, set these before starting Codex:
 
 ```powershell
-$env:VISUAL_TEAM_MCP_URL = 'https://project-visual-team-mcp.onrender.com/mcp'
+$env:VISUAL_TEAM_MCP_URL = 'https://visual-team-mcp-production.up.railway.app/mcp'
 $env:VISUAL_TEAM_TASK_ID = '<fresh QA task ID>'
 & 'C:\Users\mstin\AppData\Local\OpenAI\Codex\bin\bffc5354119c8421\codex.exe'
 ```

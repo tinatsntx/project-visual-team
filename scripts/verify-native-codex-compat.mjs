@@ -18,7 +18,7 @@ import {
 } from "./build-native-codex-compat.mjs";
 
 const developmentMcpUrl = "http://localhost:8787/mcp";
-const hostedMcpUrl = "https://project-visual-team-mcp.onrender.com/mcp";
+const hostedMcpUrl = "https://visual-team-mcp-production.up.railway.app/mcp";
 // Explicitly configured acceptance path: when set, plugin/mcp.json must pin
 // this exact endpoint; unset, either documented default is accepted.
 const acceptanceMcpUrl = process.env.VISUAL_TEAM_ACCEPTANCE_MCP_URL;

@@ -3,7 +3,7 @@
   "mcpServers": {
     "visual-team": {
       "type": "streamable-http",
-      "url": "https://project-visual-team-mcp.onrender.com/mcp"
+      "url": "https://visual-team-mcp-production.up.railway.app/mcp"
     }
   }
 }
