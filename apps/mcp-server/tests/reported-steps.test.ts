@@ -242,9 +242,10 @@ describe("reported workflow boundaries", () => {
     assert.ok(mapped.ok);
     const detail = mapped.event.detail ?? "";
     assert.ok(detail.length <= EVENT_DETAIL_MAX_CHARS);
-    assert.ok(detail.includes(`result: ${"S".repeat(500)}`));
-    assert.ok(detail.includes("verification: failed"));
-    assert.ok(detail.includes("https://example.test/artifact/1"));
+    assert.equal(
+      detail,
+      `result: ${"S".repeat(500)}; verification: failed; artifacts: Synthetic reference (https://example.test/artifact/1)`,
+    );
     // Structured fields survive whole alongside the bounded text.
     assert.equal(mapped.event.result?.summary, "S".repeat(500));
     assert.equal(mapped.event.result?.verification, "failed");

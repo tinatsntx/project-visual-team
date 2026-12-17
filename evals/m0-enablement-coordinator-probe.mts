@@ -63,13 +63,16 @@ try {
   const read = await call("get_visual_task", { taskId: completed.taskId }, completed.capability);
   const event = read.structuredContent.recentEvents.find((e: { kind: string }) => e.kind === "task_finished");
   const detail = event?.detail ?? "";
+  const [, verification, artifact] = detail.split("; ");
+  const verificationRetained = verification === "verification: failed";
+  const artifactRetained = artifact === "artifacts: Synthetic reference (https://example.test/artifact/1)";
   findings.push({
     case: "accepted-finish-preserves-verification-and-reference",
-    pass: detail.includes("verification: failed") && detail.includes("https://example.test/artifact/1"),
+    pass: verificationRetained && artifactRetained,
     finishApplied: finishResult.structuredContent.applied,
     detailLength: detail.length,
-    verificationRetained: detail.includes("verification: failed"),
-    artifactRetained: detail.includes("https://example.test/artifact/1"),
+    verificationRetained,
+    artifactRetained,
   });
   for (const finding of findings) process.stdout.write(JSON.stringify(finding) + "\n");
   if (findings.some((finding) => !finding.pass)) process.exitCode = 1;
